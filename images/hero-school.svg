@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" rx="28" fill="#EEF2FF"/>
+  <circle cx="480" cy="90" r="65" fill="#FDE68A"/>
+  <circle cx="110" cy="370" r="85" fill="#C7D2FE"/>
+  <!-- School Building -->
+  <rect x="140" y="160" width="320" height="210" rx="16" fill="#FFFFFF" stroke="#4F46E5" stroke-width="4"/>
+  <polygon points="120,165 300,65 480,165" fill="#4F46E5"/>
+  <circle cx="300" cy="122" r="22" fill="#FBBF24" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Door -->
+  <rect x="265" y="265" width="70" height="105" rx="35" fill="#F59E0B"/>
+  <!-- Windows -->
+  <rect x="175" y="205" width="55" height="55" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="3"/>
+  <rect x="370" y="205" width="55" height="55" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="3"/>
+  <!-- ABC Blocks -->
+  <rect x="70" y="305" width="52" height="52" rx="10" fill="#10B981"/>
+  <text x="96" y="339" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle">A</text>
+  <rect x="478" y="305" width="52" height="52" rx="10" fill="#EC4899"/>
+  <text x="504" y="339" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle">B</text>
+  <rect x="488" y="248" width="44" height="44" rx="8" fill="#3B82F6"/>
+  <text x="510" y="278" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">C</text>
+</svg>

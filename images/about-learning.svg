@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <rect width="600" height="420" rx="24" fill="#FFFBEB"/>
+  <circle cx="300" cy="210" r="150" fill="#FEF3C7"/>
+  <!-- Book -->
+  <path d="M150 280 C210 250, 270 265, 300 290 C330 265, 390 250, 450 280 L450 150 C390 120, 330 135, 300 160 C270 135, 210 120, 150 150 Z" fill="#FFFFFF" stroke="#D97706" stroke-width="5"/>
+  <line x1="300" y1="160" x2="300" y2="290" stroke="#D97706" stroke-width="4"/>
+  <!-- Stars & Pencil -->
+  <polygon points="300,55 310,82 338,82 315,98 324,125 300,108 276,125 285,98 262,82 290,82" fill="#F59E0B"/>
+  <circle cx="185" cy="95" r="14" fill="#6366F1"/>
+  <circle cx="415" cy="95" r="14" fill="#10B981"/>
+</svg>
