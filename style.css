@@ -1,0 +1,9 @@
+/* Custom styles for Manish Enterprises */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Smooth focus and subtle hover elevations */
+a, button, input, select, textarea {
+    transition: all 0.2s ease-in-out;
+}
